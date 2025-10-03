@@ -6,9 +6,6 @@ import android.os.VibrationEffect
 import android.os.Vibrator
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
-import com.example.perifericos.databinding.ActivityMainBinding
-import androidx.core.view.ViewCompat
-import androidx.core.view.WindowInsetsCompat
 import com.example.perifericos.databinding.ActivityVibracionBinding
 
 class Vibracion : AppCompatActivity() {

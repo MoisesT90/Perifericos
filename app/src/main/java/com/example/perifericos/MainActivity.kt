@@ -13,12 +13,10 @@ class MainActivity : AppCompatActivity() {
         binding = ActivityMainBinding.inflate(layoutInflater)
         setContentView(binding.root)
 
-        /*/ Ir a la actividad de Linterna
         binding.btnLinterna.setOnClickListener {
             val intent = Intent(this, LinternaActivity::class.java)
             startActivity(intent)
         }
-            */
         // Ir a la actividad de Vibración
         binding.btnVibracion.setOnClickListener {
             val intent = Intent(this, Vibracion::class.java)
